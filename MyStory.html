@@ -9,18 +9,14 @@
 <body>
     <div>
         <!-- Fixed Navigation Bar -->
-        <nav>
-            <!-- Home Button with Image Icon on the Left -->
-            <a href="index.html" class="home-button">
-                <img src="Images/HomePage/GoldAwardLogo.png" alt="Gold Award" class="home-icon"> Gold Award
-            </a>
-            <a href="About.html">About</a>
-            <a href="LearnMore.html">Learn More</a>
-            <a href="Curriculum.html">Curriculum</a>
-            <a href="GetHelp.html">Get Help</a>
-            <a href="Resources.html">Resources</a>
-            <a href="Contact.html">Contact</a>
-        </nav>
+        <div id="navbar-placeholder"></div>
+        <script>
+            fetch('/Navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-placeholder').innerHTML = data;
+            });
+        </script>
     </div>
     <div class="Header">
         <p>
