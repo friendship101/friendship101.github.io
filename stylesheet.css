@@ -14,8 +14,6 @@ body, h1, h2, nav {
 
 /* Adds padding to the body to ensure content isn't hidden behind the navbar */
 body {
-    display: flex;
-    flex-direction: column;
     padding-top: 5%;  /* Adjust this value based on the height of your navbar */
     min-height: 100vh;  /* Ensure the page content fills at least the height of the viewport */
     background-color: var(--primary-color);
@@ -23,6 +21,9 @@ body {
 
 /* Wrapper for all content */
 .Header {
+    max-width: 1100px;       /* Prevents text from getting too wide on large screens */
+    margin: 0 auto;          /* Centers the container horizontally */
+    padding-inline: 20px;    /* Adds 20px of space on both the left and right sides */
     background-color: var(--accent-color);
     padding-block: 5%;  /* Adjust based on the height of your nav */
     color: var(--text-color);
