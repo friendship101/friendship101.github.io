@@ -162,3 +162,7 @@ table, th, td {
 li {
   margin-bottom: -0.3%;
 }
+
+pre{
+    width: 50%;
+}
