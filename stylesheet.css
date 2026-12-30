@@ -42,6 +42,8 @@ nav {
 
 /* Styling for the buttons in the navigation bar */
 nav a {
+    display: flex;
+    align-items: center;
     color: rgb(255, 255, 255);
     font-size: large;
     text-decoration: none;

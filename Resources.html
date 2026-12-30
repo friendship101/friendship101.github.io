@@ -27,17 +27,13 @@
         <p style="text-align: left; padding-left: 2%;">...</p>
     </div>
 
-    <footer> 
-        <br>
-        <a href="About.html">About</a>
-        <a href="LearnMore.html">Learn More</a>
-        <a href="Curriculum.html">Curriculum</a>
-        <a href="GetHelp.html">Get Help</a>
-        <a href="Resources.html">Resources</a>
-        <a href="Contact.html">Contact</a>
-        <p><br>This website was created as part of a Girl Scout Gold Award project to educate and empower youth about healthy peer relationships.</p>
-        <div class="footerRect"></div>
-        </div>  
-    </footer>
+    <div id="footer-placeholder"></div>
+    <script>
+        fetch('/Footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer-placeholder').innerHTML = data;
+        });
+    </script>
 </body>
 </html>
