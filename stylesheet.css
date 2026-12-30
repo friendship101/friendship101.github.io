@@ -58,6 +58,8 @@ nav a:hover {
     background-color: var(--accent-color);
     color: #000000;
     font-weight: bold;
+    padding: 1% 1%;
+    border-radius: 5%;
 }
 
 footer {
